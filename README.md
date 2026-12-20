@@ -1,46 +1,30 @@
-# TypeScript Fundamentals
+# TypeScript
 
-A hands-on collection of TypeScript examples and exercises covering the language's type system, type safety, object-oriented programming, and modular code organization.
+A set of examples I use to practise TypeScript, starting with basic types and moving towards more involved ways of describing and organizing code.
 
-## Learning Path
+The folders cover:
 
-| Folder | Topic | Concepts |
-|---|---|---|
-| `intro/` | Introduction | Setup, compilation with `tsc`, running TypeScript with Node.js |
-| `basic_types/` | Basic types | Primitives, arrays, and type checking |
-| `typeannotations_inferece/` | Type annotations & inference | Explicit annotations, inference, function parameters, return types, `void` |
-| `objects/` | Interfaces & objects | Object shapes, interfaces, optional properties |
-| `type_aliases_union_types/` | Type aliases & unions | Custom aliases and union types |
-| `classes_oop/` | Classes & OOP | Classes, constructors, access modifiers |
-| `generics/` | Generics | Reusable type-safe functions and generic parameters |
-| `enums/` | Enums | Named numeric constants |
-| `advanced_types/` | Advanced types | Discriminated unions and type narrowing |
-| `utility_types/` | Utility types | `Partial<T>`, `Readonly<T>`, `Pick<T, K>` |
-| `modules/` | Modules | Organizing code with `export` and `import` |
+- Basic types, annotations, and type inference
+- Objects, interfaces, aliases, and union types
+- Classes and object-oriented programming
+- Generics and enums
+- Advanced and utility types
+- Modules and imports
 
-## Prerequisites
+## Running an example
 
-- [Node.js](https://nodejs.org)
-- [TypeScript](https://www.typescriptlang.org/) (install with `npm install -g typescript`)
+You'll need Node.js and the TypeScript compiler. If TypeScript isn't installed yet:
 
-## Compile and Run an Example
+```bash
+npm install -g typescript
+```
 
-1. Navigate to a topic folder:
+Then move into a topic folder, compile a file, and run the JavaScript output. For example:
 
-   ```bash
-   cd classes_oop
-   ```
+```bash
+cd classes_oop
+tsc class.ts
+node class.js
+```
 
-2. Compile a TypeScript file:
-
-   ```bash
-   tsc class.ts
-   ```
-
-3. Run the generated JavaScript:
-
-   ```bash
-   node class.js
-   ```
-
-Use the filename that exists in the selected folder. The examples are organized by topic so you can explore the fundamentals before moving into more advanced TypeScript features.
+Use a filename that actually exists in the folder you're working in. The examples are split by topic so it's easy to focus on one concept at a time.
